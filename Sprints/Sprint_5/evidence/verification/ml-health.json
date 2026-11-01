@@ -1,0 +1,95 @@
+{
+  "status": "ok",
+  "active_model": "baseline",
+  "regions": [
+    "Aegyptus",
+    "Africa",
+    "Asia Minor and Cyprus",
+    "Britannia",
+    "Danube and Balkans",
+    "Gallia",
+    "Germania and Raetia",
+    "Greece",
+    "Hispania",
+    "Italia",
+    "Levant",
+    "Other",
+    "Sicilia"
+  ],
+  "metrics": {
+    "baseline": {
+      "model": "TF-IDF char n-grams + linear models",
+      "region": {
+        "n_test": 11285,
+        "accuracy": 0.5084,
+        "top3_accuracy": 0.7637,
+        "macro_f1": 0.4411
+      },
+      "date": {
+        "n_test": 8948,
+        "mae_years": 68.4,
+        "median_ae_years": 48.5,
+        "within_50_years": 0.5114,
+        "interval_half_width_80": 102.3,
+        "interval_coverage_test": 0.8948,
+        "predict_mean_baseline_mae": 97.4
+      }
+    },
+    "deep": {
+      "model": "char CNN + BiGRU, multi-task (region + date bins)",
+      "region": {
+        "n_test": 11285,
+        "accuracy": 0.5636,
+        "top3_accuracy": 0.8024,
+        "macro_f1": 0.4786
+      },
+      "date": {
+        "n_test": 8948,
+        "mae_years": 61.5,
+        "median_ae_years": 38.4,
+        "within_50_years": 0.5877,
+        "interval_mass": 0.5,
+        "interval_coverage_test": 0.8748
+      }
+    },
+    "flagging": {
+      "model": "deep (region averaged with baseline)",
+      "clean_records": {
+        "date_checked": 8940,
+        "date_false_alarm_rate": 0.0463,
+        "region_checked": 11270,
+        "region_false_alarm_rate": 0.0374
+      },
+      "planted_errors": {
+        "date_shift_years": 300,
+        "date_detection_rate": 0.8318,
+        "region_swap_detection_rate": 0.5862
+      }
+    },
+    "comparison": {
+      "n_train": 92470,
+      "n_test_region": 11285,
+      "n_test_date": 8948,
+      "guess_most_common_region": 0.2432,
+      "guess_average_date_mae": 97.4,
+      "baseline": {
+        "region_accuracy": 0.5084,
+        "region_top3": 0.7637,
+        "date_mae_years": 68.4,
+        "date_median_error_years": 48.5,
+        "date_within_50_years": 0.5121,
+        "interval_coverage": 0.8957,
+        "interval_median_width_years": 205.0
+      },
+      "deep+avg": {
+        "region_accuracy": 0.5743,
+        "region_top3": 0.8111,
+        "date_mae_years": 61.5,
+        "date_median_error_years": 38.5,
+        "date_within_50_years": 0.5881,
+        "interval_coverage": 0.8748,
+        "interval_median_width_years": 125.0
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://artifact-webapp-demo.vercel.app",
+    "status": 200,
+    "ms": 383,
+    "type": [
+      "text/html; charset=utf-8"
+    ],
+    "body": "[body omitted]"
+  },
+  {
+    "url": "https://artifact-webapp-demo-api.vercel.app/",
+    "status": 401,
+    "ms": 1536,
+    "type": [
+      "application/json; charset=utf-8"
+    ],
+    "body": "{\"error\":\"Sign in to continue\"}"
+  },
+  {
+    "url": "https://artifact-webapp-demo-api.vercel.app/api/access",
+    "status": 401,
+    "ms": 175,
+    "type": [
+      "application/json; charset=utf-8"
+    ],
+    "body": "{\"error\":\"Sign in to continue\"}"
+  },
+  {
+    "url": "https://artifact-webapp-demo-api.vercel.app/api/research/records",
+    "status": 401,
+    "ms": 172,
+    "type": [
+      "application/json; charset=utf-8"
+    ],
+    "body": "{\"error\":\"Sign in to continue\"}"
+  },
+  {
+    "url": "https://artifact-webapp-ml.vercel.app/health",
+    "status": 200,
+    "ms": 9473,
+    "type": [
+      "application/json"
+    ],
+    "body": "[body omitted]"
+  }
+]

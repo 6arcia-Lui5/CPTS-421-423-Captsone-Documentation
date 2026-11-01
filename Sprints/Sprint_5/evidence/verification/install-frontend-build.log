@@ -1,0 +1,26 @@
+
+> frontend@0.0.0 build
+> vite build
+
+vite v8.3.5 building client environment for production...
+transforming...
+/*! 🌼 daisyUI 5.5.19 */
+✓ 1957 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                0.50 kB │ gzip:   0.32 kB
+dist/assets/worker.min-32WLk7pY.js           111.30 kB
+dist/assets/PhotoTranscription-DJOnVxEf.css    4.77 kB │ gzip:   1.10 kB
+dist/assets/index-CCX2K19R.css                79.66 kB │ gzip:  13.61 kB
+dist/assets/ocr-CXzwZ2LG.js                    1.40 kB │ gzip:   0.77 kB
+dist/assets/PhotoTranscription-DnLL8EHx.js    31.37 kB │ gzip:   9.90 kB
+dist/assets/index-CI5E5XVk.js                576.74 kB │ gzip: 170.81 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[INEFFECTIVE_DYNAMIC_IMPORT] lib/axios.js is dynamically imported by lib/ingestApi.js, lib/moderationApi.js but also statically imported by hooks/useAuthReq.js, lib/api.js, lib/researchApi.js, dynamic import will not move module into another chunk.
+
+✓ built in 1.01s

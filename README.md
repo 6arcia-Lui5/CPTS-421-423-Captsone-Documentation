@@ -1,64 +1,94 @@
-# Digital Humanities Data Mining & Visualization
+# Handheld Words Artifact Catalog
 
 ## Project summary
 
-### One-sentence description of the project
+Handheld Words is a private research catalog for importing, finding, editing, and reviewing artifacts, photographs, and original inscriptions.
 
-Digital Humanities Data Mining & Visualization is a web-based platform that allows authorized users to submit, search, convert, and collaboratively manage artifact records, providing a standardized, reliable, and accessible resource for researchers, educators, and hobbyists.
+The project combines a React website, an authenticated catalog API, PostgreSQL research data, and optional model assistance. Researchers retain control of source facts and accepted readings. Photo transcription and date/region suggestions remain review aids.
 
-### Additional information about the project
-
-Digital Humanities Data Mining & Visualization is an innovative web platform designed to transform artifact research by unifying fragmented databases, enabling collaborative record submission, and providing powerful search and visualization tools. The platform supports refined manual record importing, batch record uploading, and Express-to-JSON conversion to streamline the process of managing and processing artifact data. It helps researchers, educators, and hobbyists uncover historical insights faster and more accurately, while also bridging gaps in knowledge about inscriptions, correcting translation errors, and shedding light on the craftsmen behind the artifacts.
+This submission covers **Sprint 5, October 1–31, 2026**, with clearly dated November 1 verification and deployment updates. Team: Jefferson Kline, Luis Garcia Rangel, and Nicholas Vendeland.
 
 ## Installation
 
 ### Prerequisites
 
-TODO: List what a user needs to have installed before running the installation instructions below (e.g., git, which versions of Ruby/Rails)
+Developer setup requires Git, Node.js 24 with npm, PostgreSQL 14 or newer, and a Clerk development application. Optional local model services use Python 3.12 and their own dependencies. Researchers using the hosted website do not need development tools.
 
 ### Add-ons
 
-TODO: List which add-ons are included in the project, and the purpose each add-on serves in your app.
+React/Vite builds the interface; Express/TypeScript provides the API; Drizzle/PostgreSQL manages data; Clerk provides identity. The hosted demonstration uses Vercel, Neon, private Cloudflare R2 photographs, Workers AI photo readers, and a separate baseline date/region service. Development can instead use local vision/OCR services.
 
-### Installation Steps
+### Installation steps
 
-TODO: Describe the installation process (making sure you mention `bundle install`).
-Instructions need to be such that a user can just copy/paste the commands to get things set up and running.
+The application is in a separate repository:
+
+```sh
+git clone https://github.com/6arcia-Lui5/Artifact-Webapp-MVP.git
+cd Artifact-Webapp-MVP
+git checkout 757729483678f02e7fad1886ab6202d80232116a
+npm ci --prefix backend
+npm ci --prefix frontend
+npm run build --prefix backend
+npm run build --prefix frontend
+```
+
+Use the application's [development setup](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP/blob/7577294/README.md#run-the-catalog-locally) for frontend/backend environment files and Clerk configuration. Keep credentials out of Git. Use a new development database for initial setup; existing databases require the [migration/backup procedure](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP/blob/7577294/backend/RESEARCH_API.md#postgresql-migration-and-recovery).
+
+After configuration and database initialization, run these in separate terminals:
+
+```sh
+npm run dev --prefix backend
+npm run dev --prefix frontend
+```
+
+Open [localhost:5173](http://localhost:5173). On PowerShell, use `npm.cmd` if `npm.ps1` is blocked.
+
+**Installation verification:** A fresh checkout at the pinned revision installed both locked dependency sets and built both applications on November 1 using Node 24.22.1/npm 11.19.1. The check copied no credentials or environment files. Fresh database provisioning, Clerk setup, and authenticated startup were not part of that check.
 
 ## Functionality
 
-The platform provides several features for managing and working with artifact records:
+1. Sign in with an approved account; account creation alone does not grant access.
+2. Search metadata, original inscriptions, and translations, combine filters, and inspect the source record.
+3. Create or edit a draft, retaining unknown metadata and original-script inscriptions.
+4. Preview spreadsheet or museum records before importing selected valid rows.
+5. Organize readable artifacts into collections and export permitted records.
+6. Review photographs, source credits, and revision history. Correct model drafts before explicitly adding/saving them.
+7. Reviewers approve submissions or request changes; backend rules enforce permissions and revision checks.
 
-- **Search functionality:** Users can search existing artifact records to quickly locate relevant information.
-- **Express-to-JSON conversion:** Records can be processed through Express and converted into JSON format for standardized data handling.
-- **Batch record uploading:** Multiple records can be uploaded and processed at once, making it easier to work with larger datasets.
-- **Manual record importing:** The manual record-importing workflow has been refined to provide a more streamlined process for adding individual records.
-- **User authentication:** Login functionality restricts access to authorized users. The current implementation supports a maximum of 5 designated users as a temporary limitation.
-- **Web hosting:** The application is hosted on Vercel and is accessible through its deployed web application.
-- **Artifact record management:** Users can submit and collaboratively manage standardized artifact records.
-- **Search and visualization:** Users can explore artifact information through search and visualization tools designed to support research and analysis.
+The [hosted catalog](https://artifact-webapp-demo.vercel.app) is available to approved users. The November 1 [hosted setup](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP/blob/7577294/docs/hosted-demo.md) describes the current configuration. It supersedes older hosting-status paragraphs elsewhere in the application documentation: hosted date/region inference uses the baseline model; photo comparison has two vision readers and no dedicated hosted OCR engine.
 
-TODO: Write usage instructions. Structuring it as a walkthrough can help structure this section,
-and showcase your features.
+## Known problems
 
-
-## Known Problems
-
-TODO: Describe any known issues, bugs, odd behaviors or code smells.
-Provide steps to reproduce the problem and/or name a file or a function where the problem lives.
+- The shared catalog's seven legacy/test records still need source-field and image-link reconciliation against the original workbook. New import validation does not retroactively repair those rows; the source audit is tracked in issue #54.
+- Recognition can insert or confuse letters, particularly on curved/damaged Greek examples. Review against the source photograph.
+- Museum-import duplicate checks can miss equivalent manually entered artifacts. Inspect the import preview and existing catalog before saving.
+- External image links can change; preserve permitted originals with appropriate credits and backups.
+- Client acceptance, representative model evaluation, recovery/load/uptime validation, the packaged local companion, and final public/private account policy remain outstanding. Private account, role, and profile implementation is complete.
+- Similarity search, public read API policy, and complete EpiDoc validation are not established as delivered requirements.
 
 ## Contributing
 
-TODO: Leave the steps below if you want others to contribute to your project.
+Create a feature branch from the team's agreed integration branch. Link the issue, acceptance criteria, implementation, tests, and before/after evidence in a pull request. Preserve contributor history and keep source data, model measurements, and environment credentials correctly separated. Review database changes using the documented migration and recovery process.
 
-1. Fork it!
-2. Create your feature branch: `git checkout -b my-new-feature`
-3. Commit your changes: `git commit -am 'Add some feature'`
-4. Push to the branch: `git push origin my-new-feature`
-5. Submit a pull request :D
+## Additional documentation
 
-## Additional Documentation
+- [Sprint 5 report](Sprints/Sprint_5/sprint_5_report.md)
+- [Integrated project report](Sprints/Sprint_5/Project_Report_Sprint_5.docx)
+- [Project report PDF](Sprints/Sprint_5/Project_Report_Sprint_5.pdf)
+- [Project report supporting update](Sprints/Sprint_5/Sprint_5_Report_Addendum.md)
+- [Recording presentation](Sprints/Sprint_5/Sprint_5_Presentation.pptx)
+- [Full clean background video](Sprints/Sprint_5/Sprint_5_Video_Clean.mp4)
+- [Full captioned background video](Sprints/Sprint_5/Sprint_5_Video_Captioned.mp4)
+- [Timed narration](Sprints/Sprint_5/Video_Narration.md)
+- [Subtitles](Sprints/Sprint_5/Sprint_5_Video_Subtitles.srt)
+- [Commit and issue traceability](Sprints/Sprint_5/Commit_Traceability.md)
+- [Testing evidence](Sprints/Sprint_5/Testing_Evidence.md)
+- [Submission readiness](Sprints/Sprint_5/Submission_Readiness.md)
+- [Existing catalog how-to video](https://youtu.be/1ZpEK0dKiZY) — workflow demonstration; the narrated Sprint 5 submission video is still pending.
+- [Application source](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP)
+- [Reconciled current Kanban](https://github.com/users/6arcia-Lui5/projects/9/views/6)
+- [Documentation repository](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation)
 
-TODO: Provide links to additional documentation that may exist in the repo, e.g.,
-  * Sprint reports
-  * User links
+## License
+
+The documentation repository contains an MIT license. Preserve each source repository's license and the source-specific data/image reuse conditions; this README does not grant new rights to third-party material.

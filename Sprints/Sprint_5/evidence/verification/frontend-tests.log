@@ -1,0 +1,60 @@
+
+> frontend@0.0.0 test:unit
+> node --test unit-tests/*.test.mjs
+
+✔ CSV/XLSX input rejects unsupported, empty, and oversized files before upload (4.972ms)
+✔ source object IDs preserve order, deduplicate, and reject invalid or unbounded requests (2.4333ms)
+✔ default selection excludes duplicates and invalid rows without modifying preview data (0.4497ms)
+✔ commit loop stops on unchanged, missing, or errored progress while allowing forward progress (0.4036ms)
+✔ image input and source links reject unsafe types and URLs (0.8607ms)
+✔ quota formatting keeps zero separate from unknown storage (0.2922ms)
+✔ source URLs containing userinfo are rejected before browser display (0.3319ms)
+✔ gallery previews prefer thumbnails and application paths resolve to the configured API origin (0.6612ms)
+✔ restore confirmation captures the reviewed revision and keeps it fixed across concurrent record updates (0.4531ms)
+✔ photo draft fills the untouched placeholder instead of leaving a required blank entry (6.0677ms)
+✔ saved and partially edited inscriptions are preserved when a photo draft is added (1.9212ms)
+✔ photo insertion respects the maximum without dropping any existing entry (2.3623ms)
+✔ reviewers can decide others but cannot decide their own submissions (4.0347ms)
+✔ own admin approvals need a documented reason and change requests need actionable notes (3.1015ms)
+✔ role changes require admin capability and never allow admin assignment or self-promotion (0.6459ms)
+✔ queue URL parsing bounds pagination and keeps editorial status separate from scholarly status (6.1042ms)
+✔ stale moderation responses tell reviewers to inspect current revisions and preserve their notes (0.4171ms)
+✔ cancel stops the native worker during initialization and rejects pending work (3.6618ms)
+✔ only matching progress/results are accepted and success terminates the worker (7.3702ms)
+✔ model-download failure releases the worker and returns an error (1.6049ms)
+✔ worker startup errors do not leave initialization pending (0.9129ms)
+✔ only supported, nonempty photos within the byte limit are accepted (3.4209ms)
+✔ a renamed or malformed file cannot pass the header check (2.9873ms)
+✔ decoded dimensions reject excess pixels and invalid sizes (0.4686ms)
+✔ crop converts percentage bounds to pixels, covering edge pixels (1.7384ms)
+✔ invalid and empty crops cannot be processed (0.6308ms)
+✔ canvas allocation stays within both side and area budgets (0.6347ms)
+✔ rotation swaps the canvas dimensions and crop uses rotated coordinates (0.751ms)
+✔ recognition modes explicitly map to inscription language and script (0.2878ms)
+✔ vision photos are JPEG and stay below the hosted request limit with room for multipart headers (4.4705ms)
+✔ a vision crop that cannot meet the size cap is rejected rather than sent to fail at the host (8.3074ms)
+✔ catalog photos are fetched without credentials or a referrer and validated before use (164.3629ms)
+✔ catalog links reject unsupported schemes, pages, bad status and mislabeled image bytes (2.6096ms)
+✔ catalog download rejects an oversized advertised length without reading the stream (5.5394ms)
+✔ catalog download enforces the actual byte budget even when the host reports a smaller size (1.4827ms)
+✔ catalog download respects cancellation and the request timeout signal (1.4195ms)
+✔ unknown source metadata opens the editor in draft mode (3.2264ms)
+✔ draft payload retains unknowns as null without mutating text or the form (0.5782ms)
+✔ draft edits preserve unknown flags and normalize explicit date ranges without inventing dates (1.8283ms)
+✔ published literal inscriptions retain unknown metadata and markings through draft edits (0.5807ms)
+✔ blob downloads preserve actionable JSON export errors (4.306ms)
+✔ download error reads retain malformed, oversized, and already decoded responses (2.0731ms)
+✔ catalog URLs retain text, structured facets, signed years and pagination on reload (6.5213ms)
+✔ pagination is bounded and malformed URL settings receive safe defaults (0.6297ms)
+✔ date validation rejects reversed and noninteger ranges while retaining BCE and zero (0.6763ms)
+✔ changing filters resets the page, pagination retains filters, and inputs are not mutated (0.505ms)
+✔ year validation matches server boundaries before a catalog request can be enabled (0.419ms)
+✔ display years preserve missing dates and distinguish BCE and CE (0.3083ms)
+ℹ tests 48
+ℹ suites 0
+ℹ pass 48
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1663.0227

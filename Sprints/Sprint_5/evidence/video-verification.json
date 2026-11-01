@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-11-01T21:51:05.109Z",
+  "videos": [
+    {
+      "name": "Sprint_5_Video_Clean.mp4",
+      "sha256": "bf61df67a459e5a1da1f261207ddf8940c78371c2f846b4460c9a060a43effae",
+      "duration": 709.766667,
+      "bytes": 26069562,
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audio": "none (ready for voice recording)",
+      "fullDecode": "passed without errors",
+      "sampledScenes": 23
+    },
+    {
+      "name": "Sprint_5_Video_Captioned.mp4",
+      "sha256": "8fda058820665dcae719a05643fe7c4dc876916502fc54d7fecd34b234134e6a",
+      "duration": 709.766667,
+      "bytes": 19566164,
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audio": "none (ready for voice recording)",
+      "fullDecode": "passed without errors",
+      "sampledScenes": 23
+    }
+  ],
+  "scenes": 23,
+  "movingApplicationSegments": 10,
+  "narrationWords": 1573,
+  "captionLayout": "Dedicated 108-pixel subtitle band below the complete proportionally scaled picture; no captions cover application controls",
+  "reportWalkthrough": {
+    "source": "Delivered native formal report",
+    "pages": [
+      2,
+      14,
+      18
+    ],
+    "views": "Two-level table of contents, component diagram, expected/observed/status/requirements test table"
+  },
+  "browserRoute": "Browser-scoped controls did not expose continuous recording; used installed headless Playwright against an isolated application/database schema",
+  "recordingCleanup": "Recording services stopped and newly generated schema removed after independent saved-state readback; source five-record museum demo count unchanged",
+  "recordedPageErrors": 0,
+  "visualReview": {
+    "checkedAt": "2026-11-01T21:53:08.205006+00:00",
+    "result": "Inspected all 23 scene samples in both versions, each real application segment screenshot, and full-size photo/report frames; subtitle band preserves controls; report pages are real delivered-document crops.",
+    "reportSubviewSamples": 5,
+    "signInOrPasswordFootage": "not recorded"
+  }
+}

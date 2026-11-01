@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "elapsedMs": 319,
+  "response": {
+    "clean_text": "dis manibvs c porcio dionysio vixit ann viii m x diebvs xiii",
+    "model": "baseline",
+    "date": {
+      "year": 166,
+      "low": 64,
+      "high": 269
+    },
+    "region_probs": {
+      "Sicilia": 0.6241,
+      "Italia": 0.1851,
+      "Asia Minor and Cyprus": 0.062,
+      "Gallia": 0.0426,
+      "Africa": 0.0235,
+      "Hispania": 0.0228,
+      "Britannia": 0.0103,
+      "Greece": 0.0078,
+      "Germania and Raetia": 0.0061,
+      "Danube and Balkans": 0.0058,
+      "Levant": 0.0038,
+      "Other": 0.0033,
+      "Aegyptus": 0.0028
+    },
+    "region": "Sicilia",
+    "flags": [],
+    "flagged": false,
+    "id": null
+  }
+}
