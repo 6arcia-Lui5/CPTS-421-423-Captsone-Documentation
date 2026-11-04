@@ -69,7 +69,9 @@ The [hosted catalog](https://artifact-webapp-demo.vercel.app) uses Vercel for th
 
 In [October 7 feedback on Sprint 4](https://wsu.instructure.com/courses/1894794/assignments/11532044), the instructor called for greater feature completion, ML demonstrations using real artifacts, better client access, and stronger coordination. Sprint 5 responds with the integrated catalog, trained models, and museum-photograph demonstrations. A reachable login page does not confirm that the client has successfully accessed the database.
 
-The team recalls one or two Wednesday client meetings, but their October dates and contemporaneous minutes remain unconfirmed. The September 14 consultation belongs to Sprint 4. Post-deployment client acceptance still needs a dated record; developer tests do not substitute for it.
+The retained November 3 review of client correspondence records requests for term variants and multilingual museum discovery (September 4), revised artifact/inscription fields (September 30), naming and access clarification (October 12), and dataset/coin-classification questions (October 14). Luis supplied access information October 12. Jefferson answered the bot question October 18, and Hallie acknowledged it October 19. These exchanges document client priorities and replies, not acceptance of the deployed system.
+
+Scheduling correspondence confirms a September 30 meeting arrangement for 8 am and no October 7 meeting. An October 14 arrival message and October 26 scheduling query are communication evidence, not meeting minutes. The November 3 update proposed a Wednesday cadence; its acceptance was not established in the review. Two genuine October MoMs and dated post-deployment client task results remain unverified.
 
 ### Responsible use of generative AI
 

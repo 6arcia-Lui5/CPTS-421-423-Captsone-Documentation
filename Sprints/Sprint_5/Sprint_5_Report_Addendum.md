@@ -203,6 +203,10 @@ Figure 3 shows a real import workflow; the [PowerPoint](Sprint_5_Presentation.pp
 
 October 7 instructor feedback requested greater completion, real-artifact ML demonstrations, access, and coordination. The integrated features and museum-photo demonstrations respond to those requests. Actual client access and task feedback still need verification. Two authentic October MoMs have not been located; later meetings must keep their actual dates.
 
+The retained November 3 review of client correspondence records requests for term variants and multilingual museum discovery (September 4), revised artifact/inscription fields (September 30), naming and access clarification (October 12), and dataset/coin-classification questions (October 14). Luis supplied access information October 12. Jefferson answered the bot question October 18, and Hallie acknowledged it October 19. These exchanges document client priorities and replies, not acceptance of the deployed system.
+
+Scheduling correspondence confirms a September 30 meeting arrangement for 8 am and no October 7 meeting. An October 14 arrival message and October 26 scheduling query are communication evidence, not meeting minutes. The November 3 update proposed a Wednesday cadence; its acceptance was not established in the review. Two genuine October MoMs and dated post-deployment client task results remain unverified.
+
 ## VIII. Social Responsibility and Broader Impacts
 
 Preserve source identity, original scripts, uncertainty, credits, and reuse conditions. Generated readings can add or confuse letters, so researcher correction and explicit saving remain necessary. Editorial approval must not be represented as scholarly proof. Client data and photographs require appropriate access and separate, verified backups.
