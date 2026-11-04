@@ -77,6 +77,7 @@ Create a feature branch from the team's agreed integration branch. Link the issu
 - [Project report PDF](Project_Report_Sprint_5.pdf)
 - [Project report supporting update](Sprint_5_Report_Addendum.md)
 - [Recording presentation](Sprint_5_Presentation.pptx)
+- [Final recorded Sprint 5 demo video (12:19, 1080p)](Sprint_5_Final_With_Demos.mp4) — recorded presentation with product demonstrations; required unlisted YouTube publication is pending.
 - [Full clean background video](Sprint_5_Video_Clean.mp4)
 - [Full captioned background video](Sprint_5_Video_Captioned.mp4)
 - [Timed narration](Video_Narration.md)
@@ -84,7 +85,7 @@ Create a feature branch from the team's agreed integration branch. Link the issu
 - [Commit and issue traceability](Commit_Traceability.md)
 - [Testing evidence](Testing_Evidence.md)
 - [Submission readiness](Submission_Readiness.md)
-- [Existing catalog how-to video](https://youtu.be/1ZpEK0dKiZY) — workflow demonstration; the narrated Sprint 5 submission video is still pending.
+- [Existing catalog how-to video](https://youtu.be/1ZpEK0dKiZY) — workflow demonstration; the final Sprint 5 MP4 is linked above; its unlisted YouTube publication remains pending.
 - [Application source](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP)
 - [Reconciled current Kanban](https://github.com/users/6arcia-Lui5/projects/9/views/6)
 - [Documentation repository](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation)
