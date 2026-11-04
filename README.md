@@ -21,9 +21,11 @@ This submission covers **Sprint 5, October 1–31, 2026**, with clearly dated No
 | Final demo video: 12:19, unlisted | [Watch the Sprint 5 presentation](https://youtu.be/_YbQyquv4zk) |
 | Presentation slides | [Download the PowerPoint](Sprints/Sprint_5/Sprint_5_Presentation.pptx) |
 | Application source and developer setup | [Artifact-Webapp-MVP](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP) |
-| Kanban and individual contributions | [Open the project board](https://github.com/users/6arcia-Lui5/projects/9/views/6) |
+| Kanban and individual contributions | [View the submitted board snapshot](Sprints/Sprint_5/evidence/kanban-reconciled-2026-11-01.png) · [Read the contribution mapping](Sprints/Sprint_5/Commit_Traceability.md) |
 
 The PDF is the current formal report, including the November 4 submission links and client-correspondence summary. The sprint report follows the supplied sprint-report template. The sections below follow the README template: installation, functionality, known problems, contributing, documentation, and license.
+
+The linked board snapshot is public and dated November 1. The [live GitHub project](https://github.com/users/6arcia-Lui5/projects/9/views/6) requires project access; the snapshot and contribution mapping provide the submitted review evidence.
 
 For Canvas, submit this repository's URL and the unlisted YouTube URL above. The assignment's final-submission instructions request those two links; a ZIP is optional supporting material.
 
