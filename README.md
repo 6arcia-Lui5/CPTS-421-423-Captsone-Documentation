@@ -8,6 +8,8 @@ The project combines a React website, an authenticated catalog API, PostgreSQL r
 
 This submission covers **Sprint 5, October 1–31, 2026**, with clearly dated November 1 verification and deployment updates. Team: Jefferson Kline, Luis Garcia Rangel, and Nicholas Vendeland.
 
+**Sprint 5 demo video (unlisted):** [Watch the final presentation on YouTube](https://youtu.be/_YbQyquv4zk).
+
 ## Installation
 
 ### Prerequisites
@@ -77,7 +79,7 @@ Create a feature branch from the team's agreed integration branch. Link the issu
 - [Project report PDF](Sprints/Sprint_5/Project_Report_Sprint_5.pdf)
 - [Project report supporting update](Sprints/Sprint_5/Sprint_5_Report_Addendum.md)
 - [Recording presentation](Sprints/Sprint_5/Sprint_5_Presentation.pptx)
-- [Final recorded Sprint 5 demo video (12:19, 1080p)](Sprints/Sprint_5/Sprint_5_Final_With_Demos.mp4) — recorded presentation with product demonstrations; required unlisted YouTube publication is pending.
+- [Final recorded Sprint 5 demo video (12:19, 1080p)](Sprints/Sprint_5/Sprint_5_Final_With_Demos.mp4) — recorded presentation with product demonstrations; [published as Unlisted on YouTube](https://youtu.be/_YbQyquv4zk).
 - [Full clean background video](Sprints/Sprint_5/Sprint_5_Video_Clean.mp4)
 - [Full captioned background video](Sprints/Sprint_5/Sprint_5_Video_Captioned.mp4)
 - [Timed narration](Sprints/Sprint_5/Video_Narration.md)
@@ -85,7 +87,7 @@ Create a feature branch from the team's agreed integration branch. Link the issu
 - [Commit and issue traceability](Sprints/Sprint_5/Commit_Traceability.md)
 - [Testing evidence](Sprints/Sprint_5/Testing_Evidence.md)
 - [Submission readiness](Sprints/Sprint_5/Submission_Readiness.md)
-- [Existing catalog how-to video](https://youtu.be/1ZpEK0dKiZY) — workflow demonstration; the final Sprint 5 MP4 is linked above; its unlisted YouTube publication remains pending.
+- [Existing catalog how-to video](https://youtu.be/1ZpEK0dKiZY) — workflow demonstration; the final Sprint 5 MP4 is linked above; [the full Sprint 5 presentation is published as Unlisted](https://youtu.be/_YbQyquv4zk).
 - [Application source](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP)
 - [Reconciled current Kanban](https://github.com/users/6arcia-Lui5/projects/9/views/6)
 - [Documentation repository](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation)

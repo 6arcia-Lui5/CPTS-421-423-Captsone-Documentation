@@ -12,7 +12,7 @@ Sprint 5 developed the protected catalog into a research workflow for importing,
 
 ## YouTube link of Sprint 5 Video (Make this video unlisted)
 
-**November 4 delivery update:** The final recorded presentation with product demonstrations is available as [Sprint_5_Final_With_Demos.mp4](Sprint_5_Final_With_Demos.mp4), finalized November 3. It is 12:18.62 at 1920×1080 with H.264 video and AAC audio, within the assignment’s 15-minute maximum. **Required unlisted YouTube link: publication pending.** No YouTube publication or Canvas submission is claimed. The older [catalog how-to video](https://youtu.be/1ZpEK0dKiZY) remains supplementary workflow evidence.
+**November 4 delivery update:** The final recorded presentation with product demonstrations is available as [Sprint_5_Final_With_Demos.mp4](Sprint_5_Final_With_Demos.mp4), finalized November 3. It is 12:18.62 at 1920×1080 with H.264 video and AAC audio, within the assignment’s 15-minute maximum. **Unlisted Sprint 5 video:** [Watch the full presentation on YouTube](https://youtu.be/_YbQyquv4zk). Published and checked on November 4. Canvas submission is not claimed. The older [catalog how-to video](https://youtu.be/1ZpEK0dKiZY) remains supplementary workflow evidence.
 
 ## What's New (User Facing)
 
@@ -105,7 +105,7 @@ These are distinct acceptance, defect, or delivery tasks; they do not undo compl
 - [#54 — Hosted recovery, operating limits, and service handoff](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation/issues/54): tracked in Sprint 6 with explicit remaining criteria.
 - [#55 — Packaged researcher local companion](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation/issues/55): tracked in Sprint 6 with explicit remaining criteria.
 
-[Issue #56 — Report, presentation, and full video delivery](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation/issues/56) tracks the current submission work. The final recorded MP4 is delivered. Unlisted YouTube publication and Canvas preparation/submission remain outstanding.
+[Issue #56 — Report, presentation, and full video delivery](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation/issues/56) tracks the current submission work. The final recorded MP4 is delivered. The unlisted YouTube video is published and linked above. Canvas preparation/submission remains outstanding.
 
 ## Code Files for Review
 
@@ -138,4 +138,4 @@ These are distinct acceptance, defect, or delivery tasks; they do not undo compl
 
 ## November 1 Submission Updates
 
-After the October 31 cutoff, the team merged PRs #10–12, corrected duplicate search forms, updated the README and how-to link, and finalized hosted AI/storage configuration. These improve the submitted system but are not backdated Sprint 5 completions. The [presentation](Sprint_5_Presentation.pptx), [integrated project report](Project_Report_Sprint_5.docx), and full clean/captioned background videos accompany this report. The final recorded MP4 was added in the November 4 delivery update; unlisted YouTube publication and dated client evidence remain submission items. The board has been updated and independently read back.
+After the October 31 cutoff, the team merged PRs #10–12, corrected duplicate search forms, updated the README and how-to link, and finalized hosted AI/storage configuration. These improve the submitted system but are not backdated Sprint 5 completions. The [presentation](Sprint_5_Presentation.pptx), [integrated project report](Project_Report_Sprint_5.docx), and full clean/captioned background videos accompany this report. The final recorded MP4 was added in the November 4 delivery update; the unlisted YouTube link is now included above; dated client evidence remains outstanding. The board has been updated and independently read back.

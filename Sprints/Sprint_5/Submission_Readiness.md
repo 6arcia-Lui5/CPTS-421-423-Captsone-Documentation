@@ -9,7 +9,7 @@ The actual Kanban is updated. The full presentation, integrated Word/PDF report 
 - Final recorded presentation with demonstrations: [Sprint_5_Final_With_Demos.mp4](Sprint_5_Final_With_Demos.mp4), finalized November 3; 12:18.62, 1920×1080, H.264/AAC, 58,988,879 bytes.
 - November 4 technical verification: the complete video and audio decoded successfully; audio is non-silent. Sampled frames show slides, presenter video, application demonstrations, report coverage, AI disclosure, and the conclusion. This is not a fresh application test or a complete human listening review.
 - Reports, original presentation and supporting evidence remain available in this folder. Older narration/subtitles and clean/captioned videos are preparation sources, not the final recorded submission.
-- Required YouTube unlisted upload/link: **pending**. Publication, visibility and playback must be verified before adding the actual URL here and to the sprint report.
+- Required YouTube unlisted upload/link: **published and verified November 4** — [full Sprint 5 presentation](https://youtu.be/_YbQyquv4zk). Anonymous YouTube metadata identifies the video as Unlisted; its 12:19 media rendition was retrieved and fully decoded. The published first frame was visually checked.
 - Canvas: **pending**. The supplied assignment showed Missing / In Progress with an October 31 deadline. Its live status, submission types, late policy and group receipt remain unverified.
 - Grading gaps still requiring real evidence: two October client MoMs, deployed client task testing/feedback, incomplete feature acceptance and reliability checks, original story points/contribution allocations, and any missing per-PR before/after evidence. See the report’s dated limitations. Do not invent records or backdate later work.
 
@@ -33,6 +33,6 @@ The November 1 status below is retained as the historical preparation baseline. 
 
 ## Publication
 
-The clean and captioned videos are historical background tracks. Use the final recorded MP4 linked above for publication. Publish it as unlisted, verify playback and visibility, then put its actual URL in the sprint report and Canvas submission alongside the repository link. No final YouTube link or Canvas submission is claimed before those actions occur.
+The clean and captioned videos are historical background tracks. Use the final recorded MP4 linked above for publication. The final video is [published as Unlisted on YouTube](https://youtu.be/_YbQyquv4zk) and linked in the sprint report. Include that URL and the repository link in the Canvas submission. Canvas submission and a receipt remain unverified.
 
 Issue #56 tracks the current delivery/publication workflow. Issues #51-55 track substantive follow-ups; completed private user management, search and public training-data work is correctly closed under #37, #38 and #42. Original story-point estimates were unavailable and have not been fabricated.
