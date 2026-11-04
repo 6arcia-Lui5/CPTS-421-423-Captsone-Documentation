@@ -2,6 +2,10 @@
 
 Handheld Words artifact catalog | Jefferson Kline, Luis Garcia Rangel, Nicholas Vendeland
 
+**GitHub repository:** [CPTS-421-423-Captsone-Documentation](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation)
+
+**Application source:** [Artifact-Webapp-MVP](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP)
+
 Sprint 5 developed the protected catalog into a research workflow for importing, finding, editing, organizing, and reviewing artifact records. Date/region suggestions and editable photo readings support researcher review. Scholarly accuracy and client acceptance remain open work.
 
 **Reporting dates:** Development through October 31 is reported as Sprint 5. Final verification, pull-request merges, the README/video update, the search-form correction, and the hosted AI configuration dated November 1 are identified separately below.
