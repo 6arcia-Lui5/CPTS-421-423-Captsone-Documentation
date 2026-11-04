@@ -1,0 +1,12 @@
+# Installed dependencies and local configuration
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Superseded Sprint 5 recording preparation retained locally
+/Sprints/Sprint_5/Sprint_5_Video_Clean.mp4
+/Sprints/Sprint_5/Sprint_5_Video_Captioned.mp4
+/Sprints/Sprint_5/Sprint_5_Video_Subtitles.srt
+/Sprints/Sprint_5/Video_Narration.md
+/Sprints/Sprint_5/Recording_Script.md

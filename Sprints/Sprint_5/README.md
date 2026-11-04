@@ -2,13 +2,30 @@
 
 ## Project summary
 
+### One-sentence description of the project
+
 Handheld Words is a private research catalog for importing, finding, editing, and reviewing artifacts, photographs, and original inscriptions.
+
+### Additional information about the project
 
 The project combines a React website, an authenticated catalog API, PostgreSQL research data, and optional model assistance. Researchers retain control of source facts and accepted readings. Photo transcription and date/region suggestions remain review aids.
 
 This submission covers **Sprint 5, October 1–31, 2026**, with clearly dated November 1 verification and deployment updates. Team: Jefferson Kline, Luis Garcia Rangel, and Nicholas Vendeland.
 
-**Sprint 5 demo video (unlisted):** [Watch the final presentation on YouTube](https://youtu.be/_YbQyquv4zk).
+## Sprint 5 review
+
+| Material | Where to find it |
+| --- | --- |
+| Sprint report: progress, contributions, feedback, and retrospective | [Read the Sprint 5 report](sprint_5_report.md) |
+| Full project report: requirements, design, testing, and prototype | [Open the current project report PDF](Project_Report_Sprint_5.pdf) |
+| Final demo video: 12:19, unlisted | [Watch the Sprint 5 presentation](https://youtu.be/_YbQyquv4zk) |
+| Presentation slides | [Download the PowerPoint](Sprint_5_Presentation.pptx) |
+| Application source and developer setup | [Artifact-Webapp-MVP](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP) |
+| Kanban and individual contributions | [Open the project board](https://github.com/users/6arcia-Lui5/projects/9/views/6) |
+
+The PDF is the current formal report, including the November 4 submission links and client-correspondence summary. The sprint report follows the supplied sprint-report template. The sections below follow the README template: installation, functionality, known problems, contributing, documentation, and license.
+
+For Canvas, submit this repository's URL and the unlisted YouTube URL above. The assignment's final-submission instructions request those two links; a ZIP is optional supporting material.
 
 ## Installation
 
@@ -20,7 +37,7 @@ Developer setup requires Git, Node.js 24 with npm, PostgreSQL 14 or newer, and a
 
 React/Vite builds the interface; Express/TypeScript provides the API; Drizzle/PostgreSQL manages data; Clerk provides identity. The hosted demonstration uses Vercel, Neon, private Cloudflare R2 photographs, Workers AI photo readers, and a separate baseline date/region service. Development can instead use local vision/OCR services.
 
-### Installation steps
+### Installation Steps
 
 The application is in a separate repository:
 
@@ -59,7 +76,7 @@ Open [localhost:5173](http://localhost:5173). On PowerShell, use `npm.cmd` if `n
 
 The [hosted catalog](https://artifact-webapp-demo.vercel.app) is available to approved users. The November 1 [hosted setup](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP/blob/7577294/docs/hosted-demo.md) describes the current configuration. It supersedes older hosting-status paragraphs elsewhere in the application documentation: hosted date/region inference uses the baseline model; photo comparison has two vision readers and no dedicated hosted OCR engine.
 
-## Known problems
+## Known Problems
 
 - The shared catalog's seven legacy/test records still need source-field and image-link reconciliation against the original workbook. New import validation does not retroactively repair those rows; the source audit is tracked in issue #54.
 - Recognition can insert or confuse letters, particularly on curved/damaged Greek examples. Review against the source photograph.
@@ -72,25 +89,17 @@ The [hosted catalog](https://artifact-webapp-demo.vercel.app) is available to ap
 
 Create a feature branch from the team's agreed integration branch. Link the issue, acceptance criteria, implementation, tests, and before/after evidence in a pull request. Preserve contributor history and keep source data, model measurements, and environment credentials correctly separated. Review database changes using the documented migration and recovery process.
 
-## Additional documentation
+## Additional Documentation
 
-- [Sprint 5 report](sprint_5_report.md)
-- [Integrated project report](Project_Report_Sprint_5.docx)
-- [Project report PDF](Project_Report_Sprint_5.pdf)
-- [Project report supporting update](Sprint_5_Report_Addendum.md)
-- [Recording presentation](Sprint_5_Presentation.pptx)
-- [Final recorded Sprint 5 demo video (12:19, 1080p)](Sprint_5_Final_With_Demos.mp4) — recorded presentation with product demonstrations; [published as Unlisted on YouTube](https://youtu.be/_YbQyquv4zk).
-- [Full clean background video](Sprint_5_Video_Clean.mp4)
-- [Full captioned background video](Sprint_5_Video_Captioned.mp4)
-- [Timed narration](Video_Narration.md)
-- [Subtitles](Sprint_5_Video_Subtitles.srt)
-- [Commit and issue traceability](Commit_Traceability.md)
-- [Testing evidence](Testing_Evidence.md)
-- [Submission readiness](Submission_Readiness.md)
-- [Existing catalog how-to video](https://youtu.be/1ZpEK0dKiZY) — workflow demonstration; the final Sprint 5 MP4 is linked above; [the full Sprint 5 presentation is published as Unlisted](https://youtu.be/_YbQyquv4zk).
-- [Application source](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP)
-- [Reconciled current Kanban](https://github.com/users/6arcia-Lui5/projects/9/views/6)
-- [Documentation repository](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation)
+- [Dated testing evidence](Testing_Evidence.md)
+- [Commit, issue, and contribution traceability](Commit_Traceability.md)
+- [Supporting project-report update](Sprint_5_Report_Addendum.md)
+- [Submission status and remaining evidence](Submission_Readiness.md)
+- [Final demo MP4 download](Sprint_5_Final_With_Demos.mp4)
+- [Short catalog how-to video](https://youtu.be/1ZpEK0dKiZY)
+- [Editable Word source from November 1](Project_Report_Sprint_5.docx) — the PDF linked above includes the later submission and client-feedback updates.
+
+The `Sprints` directory retains each sprint's deliverables. `Reports` provides report entry points and traceability. The `code` directory contains historical prototypes; implementation work and current setup belong in the application repository linked above. The pinned installation revision above identifies the Sprint 5 reproduction baseline separately from later application development.
 
 ## License
 
