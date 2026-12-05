@@ -1,6 +1,10 @@
 # CptS 423 Project Report
 
-**Current formal report:** [Project report PDF through Sprint 5](../../Sprints/Sprint_5/Project_Report_Sprint_5.pdf). This includes the November 4 submission links and client-correspondence summary, alongside requirements, design, tests, prototype evidence, and the project board.
+The [November 30 final project report](../../Sprints/Sprint_6/Handheld_Words_Final_Report.pdf) covers requirements, architecture, use cases, the illustrated research workflows, testing and delivery status. The [Sprint 6 report](../../Sprints/Sprint_6/sprint_6_report.md) adds the December 1 application revision and December 4 verification. The [researcher user manual](../../Sprints/Sprint_6/User_Manual.md) gives step-by-step instructions for the hosted catalog.
+
+## Sprint 5 archive
+
+- [Project report through Sprint 5](../../Sprints/Sprint_5/Project_Report_Sprint_5.pdf)
 
 - [Sprint 5 report](../../Sprints/Sprint_5/sprint_5_report.md)
 - [Unlisted Sprint 5 demo video](https://youtu.be/_YbQyquv4zk)

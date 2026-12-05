@@ -2,107 +2,73 @@
 
 ## Project summary
 
-### One-sentence description of the project
+Handheld Words helps researchers compare inscriptions on portable objects while keeping each photograph, reading and interpretation connected to its source.
 
-Handheld Words is a private research catalog for importing, finding, editing, and reviewing artifacts, photographs, and original inscriptions.
+The Historians built the catalog for Dr. Hallie G. Meredith at Washington State University. Researchers with approved accounts can discover objects across museums and epigraphic databases, import drafts into study collections, compare findspots with places of production, and export saved readings. The team is Jefferson Kline, Luis Garcia Rangel and Nicholas Vendeland. [Open the hosted catalog](https://artifact-webapp-demo.vercel.app)
 
-### Additional information about the project
+## Sprint 6 | November 1–December 4, 2026
 
-The project combines a React website, an authenticated catalog API, PostgreSQL research data, and optional model assistance. Researchers retain control of source facts and accepted readings. Photo transcription and date/region suggestions remain review aids.
-
-This submission covers **Sprint 5, October 1–31, 2026**, with clearly dated November 1 verification and deployment updates. Team: Jefferson Kline, Luis Garcia Rangel, and Nicholas Vendeland.
-
-## Sprint 5 review
-
-| Material | Where to find it |
+| Material | Where to start |
 | --- | --- |
-| Sprint report: progress, contributions, feedback, and retrospective | [Read the Sprint 5 report](Sprints/Sprint_5/sprint_5_report.md) |
-| Full project report: requirements, design, testing, and prototype | [Open the current project report PDF](Sprints/Sprint_5/Project_Report_Sprint_5.pdf) |
-| Final demo video: 12:19, unlisted | [Watch the Sprint 5 presentation](https://youtu.be/_YbQyquv4zk) |
-| Presentation slides | [Download the PowerPoint](Sprints/Sprint_5/Sprint_5_Presentation.pptx) |
-| Application source and developer setup | [Artifact-Webapp-MVP](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP) |
-| Kanban and individual contributions | [View the submitted board snapshot](Sprints/Sprint_5/evidence/kanban-reconciled-2026-11-01.png) · [Read the contribution mapping](Sprints/Sprint_5/Commit_Traceability.md) |
+| Sprint report | [Objectives, results, client feedback, team contributions and retrospective](Sprints/Sprint_6/sprint_6_report.md) |
+| Final project report | [Requirements, design, illustrated prototype and release tests (PDF, November 30)](Sprints/Sprint_6/Handheld_Words_Final_Report.pdf) |
+| User manual | [Find an inscription, build a collection, use the map and review a reading](Sprints/Sprint_6/User_Manual.md) |
+| Implementation | [Application source at the December 1 revision](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/tree/aff249b) |
+| Team work and open issues | [Individual contributions](Sprints/Sprint_6/sprint_6_report.md#kanban-and-individual-contributions) · [Public Sprint 6 milestone](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation/milestone/2) |
+| Demo video | [Sprint 6 video status](Sprints/Sprint_6/sprint_6_report.md#youtube-link-of-sprint-6-video) |
+| Course materials | [Rubric and original report and README templates](Sprints/Sprint_6/assignment) |
 
-The PDF is the current formal report, including the November 4 submission links and client-correspondence summary. The sprint report follows the supplied sprint-report template. The sections below follow the README template: installation, functionality, known problems, contributing, documentation, and license.
-
-The linked board snapshot is public and dated November 1. The [live GitHub project](https://github.com/users/6arcia-Lui5/projects/9/views/6) requires project access; the snapshot and contribution mapping provide the submitted review evidence.
-
-For Canvas, submit this repository's URL and the unlisted YouTube URL above. The assignment's final-submission instructions request those two links; a ZIP is optional supporting material.
+On November 30 an approved account imported four drafts into the hosted catalog and found each one again after signing in. All 14 earlier record summaries matched their pre-import values. On December 4 the live catalog loaded and anonymous API access required authentication. The sprint report records the separate status of client training and formal handoff.
 
 ## Installation
 
-### Prerequisites
+### Prerequisites and add-ons
 
-Developer setup requires Git, Node.js 24 with npm, PostgreSQL 14 or newer, and a Clerk development application. Optional local model services use Python 3.12 and their own dependencies. Researchers using the hosted website do not need development tools.
+The hosted catalog requires an approved account and a browser. Local development requires Git, Node.js 24 with npm, a new PostgreSQL 14+ development database, and a Clerk development application. React/Vite serves the interface, Express/TypeScript runs the API, and Drizzle manages PostgreSQL access. Hosted private photographs use Cloudflare R2. Optional date/region and photo-reading services have separate dependencies. [Service configuration](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/blob/aff249b/docs/hosted-demo.md)
 
-### Add-ons
+### Installation steps
 
-React/Vite builds the interface; Express/TypeScript provides the API; Drizzle/PostgreSQL manages data; Clerk provides identity. The hosted demonstration uses Vercel, Neon, private Cloudflare R2 photographs, Workers AI photo readers, and a separate baseline date/region service. Development can instead use local vision/OCR services.
+1. Clone the application, select the reviewed revision, install dependencies and build both components.
 
-### Installation Steps
+   ```sh
+   git clone https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository.git
+   cd CPTS-421-423-Capstone-Repository
+   git checkout aff249bed5a5991ad037d84880ea0a83333f3800
+   npm ci --prefix backend
+   npm ci --prefix frontend
+   npm run build --prefix backend
+   npm run build --prefix frontend
+   ```
 
-The application is in a separate repository:
+2. Create `frontend/.env` and `backend/.env` from the [application setup examples](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/blob/aff249b/README.md#2-configure-development-access). Configure a matching Clerk instance, approved account IDs, the API URL and a development database. Use the [initialization commands for a new, empty database](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/blob/aff249b/README.md#3-initialize-a-development-database) to create the baseline and apply migrations through `007_material_corrections.sql`. An existing database has its own [upgrade and backup procedure](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/blob/aff249b/backend/RESEARCH_API.md#postgresql-migration-and-recovery).
+3. From the repository root, run `npm run dev --prefix backend` in one terminal and `npm run dev --prefix frontend` in a second. Open [localhost:5173](http://localhost:5173) and sign in. On Windows, `npm.cmd` works when PowerShell blocks `npm.ps1`.
+4. To load real example data into a development catalog, open **Import → Use known object IDs**, select Heidelberg and look up `HD000047`. Check the preview, confirm one eligible row and reopen the resulting draft. If the source is already present, open the existing record. A CSV or XLSX file can be loaded through **Upload a spreadsheet**.
 
-```sh
-git clone https://github.com/6arcia-Lui5/Artifact-Webapp-MVP.git
-cd Artifact-Webapp-MVP
-git checkout 757729483678f02e7fad1886ab6202d80232116a
-npm ci --prefix backend
-npm ci --prefix frontend
-npm run build --prefix backend
-npm run build --prefix frontend
-```
-
-Use the application's [development setup](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP/blob/7577294/README.md#run-the-catalog-locally) for frontend/backend environment files and Clerk configuration. Keep credentials out of Git. Use a new development database for initial setup; existing databases require the [migration/backup procedure](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP/blob/7577294/backend/RESEARCH_API.md#postgresql-migration-and-recovery).
-
-After configuration and database initialization, run these in separate terminals:
-
-```sh
-npm run dev --prefix backend
-npm run dev --prefix frontend
-```
-
-Open [localhost:5173](http://localhost:5173). On PowerShell, use `npm.cmd` if `npm.ps1` is blocked.
-
-**Installation verification:** A fresh checkout at the pinned revision installed both locked dependency sets and built both applications on November 1 using Node 24.22.1/npm 11.19.1. The check copied no credentials or environment files. Fresh database provisioning, Clerk setup, and authenticated startup were not part of that check.
+**Fresh-checkout verification, December 4.** Both locked installs and builds passed on Node 24.22.1 and npm 11.19.1. Frontend lint, 65 frontend unit tests and 166 backend tests passed. Three opt-in backend tests skipped because the checkout had no configured test database. Account setup, schema provisioning and authenticated startup were outside this clean-install check. [Dated release and testing results](Sprints/Sprint_6/sprint_6_report.md#sprint-objectives-and-verification)
 
 ## Functionality
 
-1. Sign in with an approved account; account creation alone does not grant access.
-2. Search metadata, original inscriptions, and translations, combine filters, and inspect the source record.
-3. Create or edit a draft, retaining unknown metadata and original-script inscriptions.
-4. Preview spreadsheet or museum records before importing selected valid rows.
-5. Organize readable artifacts into collections and export permitted records.
-6. Review photographs, source credits, and revision history. Correct model drafts before explicitly adding/saving them.
-7. Reviewers approve submissions or request changes; backend rules enforce permissions and revision checks.
+Find a record, open its source and compare its original lettering with the published edition. To build a study set, preview a museum or spreadsheet import, confirm eligible rows and open the collection. The map lets you switch between findspot and production or stated origin. Reviewers can inspect record history and request changes. The [user manual](Sprints/Sprint_6/User_Manual.md) gives the steps and expected results.
 
-The [hosted catalog](https://artifact-webapp-demo.vercel.app) is available to approved users. The November 1 [hosted setup](https://github.com/6arcia-Lui5/Artifact-Webapp-MVP/blob/7577294/docs/hosted-demo.md) describes the current configuration. It supersedes older hosting-status paragraphs elsewhere in the application documentation: hosted date/region inference uses the baseline model; photo comparison has two vision readers and no dedicated hosted OCR engine.
+## Known problems
 
-## Known Problems
-
-- The shared catalog's seven legacy/test records still need source-field and image-link reconciliation against the original workbook. New import validation does not retroactively repair those rows; the source audit is tracked in issue #54.
-- Recognition can insert or confuse letters, particularly on curved/damaged Greek examples. Review against the source photograph.
-- Museum-import duplicate checks can miss equivalent manually entered artifacts. Inspect the import preview and existing catalog before saving.
-- External image links can change; preserve permitted originals with appropriate credits and backups.
-- Client acceptance, representative model evaluation, recovery/load/uptime validation, the packaged local companion, and final public/private account policy remain outstanding. Private account, role, and profile implementation is complete.
-- Similarity search, public read API policy, and complete EpiDoc validation are not established as delivered requirements.
+- A manually entered artifact may lack the source ID used for museum deduplication. Search by accession or title before confirming a match. [Issue #53](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation/issues/53)
+- Seven legacy/test records need reconciliation against the original workbook. External image links may expire. Recovery of the database and private photographs under the receiving operator remains open. [Issue #54](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation/issues/54)
+- Damaged or curved Greek lettering can produce plausible invented characters in a photo reading. Regional predictions vary by evaluation set. Compare with the photograph, cited edition and source context before saving. [Model evaluation](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/blob/aff249b/docs/ml-heidelberg-parallels.md) · [Client evaluation issue](https://github.com/6arcia-Lui5/CPTS-421-423-Captsone-Documentation/issues/52)
+- Full scholarly EpiDoc markup round trips, client acceptance and a packaged local companion for the target laptop remain open. [Sprint 6 follow-up](Sprints/Sprint_6/sprint_6_report.md#incomplete-issuesuser-stories)
 
 ## Contributing
 
-Create a feature branch from the team's agreed integration branch. Link the issue, acceptance criteria, implementation, tests, and before/after evidence in a pull request. Preserve contributor history and keep source data, model measurements, and environment credentials correctly separated. Review database changes using the documented migration and recovery process.
+Create a feature branch, link the issue and acceptance criteria, test the affected workflow and submit a pull request with before/after evidence. Document research sources, rights and verification conditions. Keep credentials and private catalog data out of commits. [Contribution guide](CONTRIBUTING.md)
 
-## Additional Documentation
+## Additional documentation
 
-- [Dated testing evidence](Sprints/Sprint_5/Testing_Evidence.md)
-- [Commit, issue, and contribution traceability](Sprints/Sprint_5/Commit_Traceability.md)
-- [Supporting project-report update](Sprints/Sprint_5/Sprint_5_Report_Addendum.md)
-- [Submission status and remaining evidence](Sprints/Sprint_5/Submission_Readiness.md)
-- [Final demo MP4 download](Sprints/Sprint_5/Sprint_5_Final_With_Demos.mp4)
-- [Short catalog how-to video](https://youtu.be/1ZpEK0dKiZY)
-- [Editable Word source from November 1](Sprints/Sprint_5/Project_Report_Sprint_5.docx) — the PDF linked above includes the later submission and client-feedback updates.
-
-The `Sprints` directory retains each sprint's deliverables. `Reports` provides report entry points and traceability. The `code` directory contains historical prototypes; implementation work and current setup belong in the application repository linked above. The pinned installation revision above identifies the Sprint 5 reproduction baseline separately from later application development.
+- [System design, installation and recovery](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/blob/aff249b/backend/RESEARCH_API.md) · [Photo storage](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/blob/aff249b/docs/image-storage.md)
+- [Semester report index](Reports/CptS423_Report/README.md) · [All sprint folders](Sprints) · [Traceability reports](Reports/Traceability)
+- [Sprint 5 report](Sprints/Sprint_5/sprint_5_report.md) · [Project report through Sprint 5](Sprints/Sprint_5/Project_Report_Sprint_5.pdf) · [Slides](Sprints/Sprint_5/Sprint_5_Presentation.pptx) · [Unlisted Sprint 5 video](https://youtu.be/_YbQyquv4zk)
+- [Sprint 5 testing](Sprints/Sprint_5/Testing_Evidence.md) · [Contribution mapping](Sprints/Sprint_5/Commit_Traceability.md) · [Board snapshot](Sprints/Sprint_5/evidence/kanban-reconciled-2026-11-01.png) · [Client correspondence summary](Sprints/Sprint_5/Sprint_5_Report_Addendum.md)
+- [Short catalog walkthrough](https://youtu.be/1ZpEK0dKiZY). Historical prototypes remain in `code`. Current development takes place in the application repository linked above.
 
 ## License
 
-The documentation repository contains an MIT license. Preserve each source repository's license and the source-specific data/image reuse conditions; this README does not grant new rights to third-party material.
+This documentation repository uses the [MIT license](LICENSE). Museum data, images, editions and model reference material retain their source-specific attribution and reuse terms.
