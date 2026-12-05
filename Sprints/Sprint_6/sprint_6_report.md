@@ -10,7 +10,7 @@ Dr. Meredith studies writing on portable objects. To compare two inscriptions, s
 
 ## YouTube link of Sprint 6 video
 
-The team will add the unlisted Sprint 6 demo link when the recording is ready.
+The [Sprint 6 presentation](Sprint_6_Presentation.pptx) includes speaker notes and suggested workflow clips. The team will add the unlisted demo link when the recording is ready.
 
 ## What's New (User Facing)
 

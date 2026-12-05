@@ -11,6 +11,7 @@ The Historians built the catalog for Dr. Hallie G. Meredith at Washington State 
 | Material | Where to start |
 | --- | --- |
 | Sprint report | [Objectives, results, client feedback, team contributions and retrospective](Sprints/Sprint_6/sprint_6_report.md) |
+| Sprint 6 presentation | [PowerPoint with speaker notes and workflow recording cues](Sprints/Sprint_6/Sprint_6_Presentation.pptx) |
 | Final project report | [Requirements, design, illustrated prototype and release tests (PDF, November 30)](Sprints/Sprint_6/Handheld_Words_Final_Report.pdf) |
 | User manual | [Find an inscription, build a collection, use the map and review a reading](Sprints/Sprint_6/User_Manual.md) |
 | Implementation | [Application source at the December 1 revision](https://github.com/6arcia-Lui5/CPTS-421-423-Capstone-Repository/tree/aff249b) |
